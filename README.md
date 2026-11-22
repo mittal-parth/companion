@@ -4,6 +4,10 @@
 
 An open-source alternative to Grok Bot, Duet, Dots and Muse, offered both self-hosted and as a managed service.
 
+## Demo
+
+Walkthrough video: https://youtu.be/O-qodE6qwMw
+
 ## What we are trying to achieve
 
 - Each user gets one cloud computer (an EC2 instance) shared by all their bots.
